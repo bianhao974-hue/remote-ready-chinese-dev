@@ -1,0 +1,117 @@
+% LaTeX Resume Template - International Standard for Software Engineers
+% 国际标准软件工程师简历模板（英文版 + 中文注释）
+%
+% Compile: xelatex resume.tex
+% 编译: xelatex resume.tex
+
+\documentclass[11pt,a4paper]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+% --- Color scheme / 配色 ---
+\definecolor{primary}{HTML}{2C3E50}
+\definecolor{accent}{HTML}{3498DB}
+\definecolor{lightgray}{HTML}{ECF0F1}
+
+% --- Custom commands / 自定义命令 ---
+\newcommand{\sectiontitle}[1]{%
+  {\large\bfseries\color{primary}#1}\\[2pt]
+  {\color{accent}\hrule}\\[4pt]
+}
+
+\newcommand{\experienceentry}[4]{%
+  \textbf{#1} \hfill \textit{#4} \\
+  \textcolor{accent}{\small #2} \hfill \small #3 \\[2pt]
+}
+
+\newcommand{\bulletlist}[1]{%
+  \begin{itemize}[leftmargin=*,nosep,after=\strut]
+    #1
+  \end{itemize}
+}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% ===== HEADER / 页眉 =====
+\begin{center}
+  {\Huge\bfseries\color{primary} YOUR NAME}\\[4pt]
+  {\color{accent} Software Engineer | Full-Stack Developer}\\[6pt]
+  \small
+  \faEnvelope\ youremail@example.com \quad
+  \faPhone\ +86 138-0000-0000 \quad
+  \faMapMarker\ Beijing, China \\[2pt]
+  \faGithub\ github.com/yourhandle \quad
+  \faLinkedin\ linkedin.com/in/yourhandle
+\end{center}
+
+\vspace{-4pt}
+
+% ===== SUMMARY / 个人简介 =====
+\sectiontitle{Professional Summary}
+
+\noindent Software Engineer with X+ years of experience building scalable web applications using Python, JavaScript, and cloud technologies. Strong background in full-stack development, system design, and cross-functional collaboration. Fluent in English and Mandarin, experienced in remote and distributed team environments.
+
+\vspace{4pt}
+% 中文对照：X年以上全栈开发经验，精通Python/JavaScript/云技术，中英双语，有远程团队协作经验。
+
+% ===== SKILLS / 技能 =====
+\sectiontitle{Technical Skills}
+
+\begin{tabularx}{\textwidth}{p{3cm}X}
+  \textbf{Languages:}     & Python, JavaScript, TypeScript, Go, SQL \\
+  \textbf{Frameworks:}    & React, Next.js, Node.js, Django, FastAPI \\
+  \textbf{Cloud \& DevOps:} & AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD \\
+  \textbf{Tools:}         & Git, PostgreSQL, Redis, Elasticsearch, Grafana \\
+\end{tabularx}
+
+% ===== EXPERIENCE / 工作经历 =====
+\sectiontitle{Experience}
+
+\experienceentry{Company Name, Inc.}{Senior Software Engineer}{Remote | 2022 -- Present}{San Francisco, CA}
+\bulletlist{
+  \item Led migration of monolithic API to microservices architecture, reducing deployment time by 60\%.
+  \item Designed and implemented real-time data pipeline processing 1M+ events/day using Kafka and Flink.
+  \item Mentored 3 junior engineers through code reviews and pair programming sessions.
+}
+
+\experienceentry{Previous Company, Ltd.}{Software Engineer}{Shanghai | 2019 -- 2022}{Shanghai, China}
+\bulletlist{
+  \item Built RESTful APIs serving 500K+ monthly active users with 99.9\% uptime.
+  \item Optimized database queries reducing average response time from 800ms to 120ms.
+  \item Collaborated with US-based product team in Agile environment using English as working language.
+}
+
+% ===== EDUCATION / 教育背景 =====
+\sectiontitle{Education}
+
+\noindent\textbf{B.S. in Computer Science}, University Name \hfill 2015 -- 2019
+% 可留空不写具体学校，面试时再透露
+
+% ===== PROJECTS / 项目 =====
+\sectiontitle{Notable Projects}
+
+\noindent\textbf{Open Source Project} \\
+GitHub: \href{https://github.com/yourhandle/project}{github.com/yourhandle/project}
+\bulletlist{
+  \item 2,000+ GitHub stars, used by 15+ companies in production.
+  \item Core contributor handling issue triage and code reviews.
+}
+
+% ===== LANGUAGES / 语言 =====
+\sectiontitle{Languages}
+
+\noindent
+\textbf{Chinese (Mandarin)} — Native \hfill
+\textbf{English} — Fluent (TOEFL 105 / IELTS 7.5) \hfill
+\textbf{Japanese} — Conversational (JLPT N3)
+
+\end{document}
